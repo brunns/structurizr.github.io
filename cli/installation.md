@@ -38,14 +38,14 @@ Alternative images are available via:
 The Structurizr CLI can be installed via [Homebrew](https://brew.sh) as follows:
 
 ```
-brew install structurizr-cli
+brew install structurizr
 ```
 
 And to upgrade:
 
 ```
 brew update
-brew upgrade structurizr-cli
+brew upgrade structurizr
 ```
 
 ### Scoop (Windows only)
